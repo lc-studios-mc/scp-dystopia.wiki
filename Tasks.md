@@ -37,8 +37,8 @@ fix these bugs etc etc
 ### Mobs
 
 - [x] armed classd behavior very broken
-- [ ] security officers dont deal with armed classds
-- [ ] turrets dont deal with armed classds
+- [x] security officers dont deal with armed classds
+- [x] turrets dont deal with armed classds
 - [ ] no field doctor gun sound
 - [ ] no chaos insurgency gun sound
 - [ ] mtf epsilon 10 announc sound too loud
