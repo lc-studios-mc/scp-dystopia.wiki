@@ -36,7 +36,7 @@ fix these bugs etc etc
 
 ### Mobs
 
-- [ ] armed classd behavior very broken
+- [x] armed classd behavior very broken
 - [ ] security officers dont deal with armed classds
 - [ ] turrets dont deal with armed classds
 - [ ] no field doctor gun sound
