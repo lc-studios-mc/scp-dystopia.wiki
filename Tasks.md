@@ -46,14 +46,14 @@ fix these bugs etc etc
 - [ ] mtf hammer down gunshot sound too loud
 - [ ] m249 turret gunshot sound too loud
 - [ ] apache heli sounds too loud
-- [ ] scp 001 gg swinging sword even after killing target
+- [x] scp 001 gg swinging sword even after killing target
 - [ ] scp 049 doesnt attack well
 - [ ] scp 106 doesnt move towards nor attack target
 - [ ] scp 131 not looking at 173
 - [ ] scp 173 completely broken eyesight system
 - [ ] scp 173 doesnt work
 - [ ] scp 457 crappy target chasing
-- [ ] scp 3199 attack doesnt stop
+- [x] scp 3199 attack doesnt stop
 - [ ] scp 3998 doesnt burn during night time
 - [ ] scp 5167 boss sounds too loud
 - [ ] scp 5167 dragon son's aim is kinda goofed up
