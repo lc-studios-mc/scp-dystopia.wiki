@@ -14,21 +14,21 @@ fix these bugs etc etc
 
 **Missing "wrencheable" notice**
 
-- [ ] cafeteria chair
-- [ ] security cam
-- [ ] catwalk fence
-- [ ] ceiling pipeline
-- [ ] delivery box
-- [ ] hang lamp
-- [ ] rack1
-- [ ] restroom sign
-- [ ] server rack
-- [ ] table2
-- [ ] warehouse rack
-- [ ] weapon crate (openable)
-- [ ] poster
-- [ ] wall sign
-- [ ] wall image
+- [x] cafeteria chair
+- [x] security cam
+- [x] catwalk fence
+- [x] ceiling pipeline
+- [x] delivery box
+- [x] hang lamp
+- [x] rack1
+- [x] restroom sign
+- [x] server rack
+- [x] table2
+- [x] warehouse rack
+- [x] weapon crate (openable)
+- [x] poster
+- [x] wall sign
+- [x] wall image
 
 ### Items
 
