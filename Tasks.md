@@ -6,11 +6,11 @@ fix these bugs etc etc
 
 ### Blocks
 
-- [ ] buttons and keycards not in their own category
-- [ ] no "not enough clearance level" feedback on doors
+- [x] buttons and keycards not in their own category
+- [x] no "not enough clearance level" feedback on doors
 - [ ] sit direction not respecting block direction
 - [ ] many (not all) block geometries has weird edges
-- [ ] medical bay sign not in posters and wall signs category
+- [x] medical bay sign not in posters and wall signs category
 
 **Missing "wrencheable" notice**
 
