@@ -41,10 +41,10 @@ fix these bugs etc etc
 - [x] turrets dont deal with armed classds
 - [x] no field doctor gun sound
 - [x] no chaos insurgency gun sound
-- [ ] mtf epsilon 10 announc sound too loud
-- [ ] mtf eta 10 announc sound too loud
-- [ ] mtf hammer down gunshot sound too loud
-- [ ] m249 turret gunshot sound too loud
+- [x] mtf epsilon 10 announc sound too loud
+- [x] mtf eta 10 announc sound too loud
+- [x] mtf hammer down gunshot sound too loud
+- [x] m249 turret gunshot sound too loud
 - [ ] apache heli sounds too loud
 - [x] scp 001 gg swinging sword even after killing target
 - [ ] scp 049 doesnt attack well
