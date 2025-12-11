@@ -32,15 +32,15 @@ fix these bugs etc etc
 
 ### Items
 
-- [ ] m4a1 gunshot sound too loud
+- [x] m4a1 gunshot sound too loud
 
 ### Mobs
 
 - [x] armed classd behavior very broken
 - [x] security officers dont deal with armed classds
 - [x] turrets dont deal with armed classds
-- [ ] no field doctor gun sound
-- [ ] no chaos insurgency gun sound
+- [x] no field doctor gun sound
+- [x] no chaos insurgency gun sound
 - [ ] mtf epsilon 10 announc sound too loud
 - [ ] mtf eta 10 announc sound too loud
 - [ ] mtf hammer down gunshot sound too loud
