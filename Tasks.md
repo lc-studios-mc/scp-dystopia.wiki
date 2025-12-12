@@ -50,8 +50,8 @@ fix these bugs etc etc
 - [ ] scp 049 doesnt attack well
 - [ ] scp 106 doesnt move towards nor attack target
 - [ ] scp 131 not looking at 173
-- [ ] scp 173 completely broken eyesight system
-- [ ] scp 173 doesnt work
+- [x] scp 173 completely broken eyesight system
+- [x] scp 173 doesnt work
 - [ ] scp 457 crappy target chasing
 - [x] scp 3199 attack doesnt stop
 - [ ] scp 3998 doesnt burn during night time
