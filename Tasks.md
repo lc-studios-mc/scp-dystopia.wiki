@@ -47,7 +47,7 @@ fix these bugs etc etc
 - [x] m249 turret gunshot sound too loud
 - [x] apache heli sounds too loud
 - [x] scp 001 gg swinging sword even after killing target
-- [ ] scp 049 doesnt attack well
+- [x] scp 049 doesnt attack well
 - [ ] scp 106 doesnt move towards nor attack target
 - [ ] scp 131 not looking at 173
 - [ ] scp 173 old appearance copyright
