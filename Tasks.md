@@ -48,7 +48,8 @@ fix these bugs etc etc
 - [x] apache heli sounds too loud
 - [x] scp 001 gg swinging sword even after killing target
 - [x] scp 049 doesnt attack well
-- [ ] scp 106 doesnt move towards nor attack target
+- [x] scp 106 doesnt move towards nor attack target
+  - ⚠️ Old movement behavior could not be replicated (probably because of Minecraft updates) so it has been replaced with a basic melee AI
 - [ ] scp 131 not looking at 173
 - [ ] scp 173 old appearance copyright
 - [x] scp 173 completely broken eyesight system
