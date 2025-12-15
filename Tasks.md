@@ -54,7 +54,7 @@ fix these bugs etc etc
 - [ ] scp 173 old appearance copyright
 - [x] scp 173 completely broken eyesight system
 - [x] scp 173 doesnt work
-- [ ] scp 457 crappy target chasing
+- [x] scp 457 crappy target chasing
 - [x] scp 3199 attack doesnt stop
 - [ ] scp 3998 doesnt burn during night time
 - [ ] scp 5167 boss sounds too loud
