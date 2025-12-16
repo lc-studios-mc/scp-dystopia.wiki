@@ -8,7 +8,7 @@ fix these bugs etc etc
 
 - [x] buttons and keycards not in their own category
 - [x] no "not enough clearance level" feedback on doors
-- [ ] sit direction not respecting block direction
+- [x] sit direction not respecting block direction
 - [ ] many (not all) block geometries has weird edges
 - [x] medical bay sign not in posters and wall signs category
 
