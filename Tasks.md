@@ -10,6 +10,7 @@ fix these bugs etc etc
 - [x] no "not enough clearance level" feedback on doors
 - [x] sit direction not respecting block direction
 - [ ] many (not all) block geometries has weird edges
+  - ⚠️ idk why this happens. i cant fix.
 - [x] medical bay sign not in posters and wall signs category
 
 **Missing "wrencheable" notice**
