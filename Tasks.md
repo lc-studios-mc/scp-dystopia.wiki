@@ -59,4 +59,4 @@ fix these bugs etc etc
 - [x] scp 3199 attack doesnt stop
 - [x] scp 3998 doesnt burn during night time
 - [x] scp 5167 boss sounds too loud
-- [ ] scp 5167 dragon son's aim is kinda goofed up
+- [x] scp 5167 dragon son's aim is kinda goofed up
