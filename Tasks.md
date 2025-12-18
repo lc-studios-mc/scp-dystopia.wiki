@@ -52,7 +52,7 @@ fix these bugs etc etc
 - [x] scp 106 doesnt move towards nor attack target
   - ⚠️ Old movement behavior could not be replicated (probably because of Minecraft updates) so it has been replaced with a basic melee AI
 - [x] scp 131 not looking at 173
-- [ ] scp 173 old appearance copyright
+- [x] scp 173 old appearance copyright
 - [x] scp 173 completely broken eyesight system
 - [x] scp 173 doesnt work
 - [x] scp 457 crappy target chasing
